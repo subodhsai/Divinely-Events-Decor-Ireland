@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" /><title>Enquiry form registration</title></head>
+  <body>
+    <!--
+      Netlify Forms detects forms in static HTML at deploy time. The React enquiry
+      form in src/components/Enquiry.tsx POSTs to this file (/__forms.html) with
+      form-name "wedding-inquiry". Keep the field names here in sync with it.
+    -->
+    <form name="wedding-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="wedding-inquiry" />
+      <input name="bot-field" />
+      <input type="text" name="name" />
+      <input type="text" name="partnerName" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="date" name="weddingDate" />
+      <input type="text" name="ceremonyVenue" />
+      <input type="number" name="guestCount" />
+      <input type="text" name="receptionVenue" />
+      <input type="text" name="budget" />
+      <input type="text" name="howDidYouFindUs" />
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>
